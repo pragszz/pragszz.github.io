@@ -20,16 +20,16 @@ window.SITE = {
 
   projects: [
     {
-      id: "trustlens",
+      id: "caughtin4k",
       title: "Caught in 4K",
-      sub: "TrustLens, a trust layer for AI that reads untrusted content",
+      sub: "A security layer that stops AI shopping assistants being manipulated by fake or booby-trapped listings",
       when: "Nov 2026 – now",
       where: "AI in Practice · Plaksha University",
       team: "Two-person team",
       repo: "https://github.com/pragszz/TrustLens/tree/multi-agent-stage",
-      desc: "AI shopping assistants read seller listings and believe them. Some listings lie, and some hide instructions meant for the AI. TrustLens checks every listing before the assistant is allowed to use it, so a seller can no longer steer what the assistant tells a shopper.",
+      desc: "AI shopping assistants believe whatever sellers write. That becomes a problem when a listing's photo doesn't match its description, or when it hides instructions aimed at the AI itself. Caught in 4K screens every listing before an assistant is allowed to use it, so shoppers get answers based on what is actually for sale, not on what a seller wants the AI to say. Tested on 1,632 real Myntra listings with planted attacks.",
       results: [
-        ["33% → 0%", "assistant runs hijacked, without and with TrustLens"],
+        ["33% → 0%", "assistant runs hijacked, without and with Caught in 4K"],
         ["84–89%", "of attacks caught"],
         ["0.98", "AUROC, at best"],
         ["1.2%", "of honest listings wrongly blocked, when 1% of the catalogue is poisoned"]
@@ -39,13 +39,13 @@ window.SITE = {
     {
       id: "physiheat",
       title: "PhysiHeat",
-      sub: "Deep learning for street-level heat stress in Delhi",
+      sub: "Street-level heat maps for Delhi in milliseconds, so planners can test where shade helps most",
       when: "Nov 2026 – now",
       where: "Deep Learning · Plaksha University",
       team: "Team of three: Soham, Neeti and Pragya",
       repo: "https://github.com/pragszz/physiheat",
       status: "In progress",
-      desc: "Planners in Delhi want to know what a row of trees does to the heat a pedestrian feels at 2 pm. The physics model that answers it is slow. We're training a network to answer in milliseconds, so a planner can try a change and see the result straight away.",
+      desc: "The heat a pedestrian feels on a Delhi street in May depends on shade, walls and open sky, not just the air temperature. Physics simulations can map it street by street, but each run is far too slow for a planner trying out ideas. PhysiHeat is a deep-learning model that produces the same street-level heat maps in milliseconds, so a question like \u201cwhat if we planted trees here?\u201d gets an answer straight away. Built on open satellite and weather data.",
       results: [
         ["~12 ms", "per 1 m map tile, instead of a full physics run"],
         ["4.11 °C", "error (MAE) of the reproduced NeurIPS 2023 baseline"],
@@ -57,12 +57,12 @@ window.SITE = {
     {
       id: "sundance",
       title: "83 films. Ten bids.",
-      sub: "Which Sundance films should a streaming service bid on?",
+      sub: "Predicting which Sundance films a streaming service should bid on, before audiences decide",
       when: "Nov 2026",
       where: "ML for Business Analytics · Plaksha University",
       team: "Team of three: Pragya, Archit and Neeti",
       repo: "https://github.com/pragszz/sundance-acquisitions",
-      desc: "Every January, a streaming service sees a few dozen festival films and can seriously bid on maybe ten. The usual shortcut is to back the famous director. We tested whether a model picks better, on Sundance films from 2014 to 2022.",
+      desc: "Every January a streaming service sees dozens of Sundance premieres and can seriously bid on maybe ten. The usual shortcut is to back the famous director. We built models on nine years of festival line-ups (2014\u20132022) and tested them the way a buyer would face it: each year ranked blind, using only earlier festivals. The models beat the famous-director rule in every test year, and spotted breakout films from first-time directors that the shortcut ignores.",
       results: [
         ["70%", "of the popularity gap closed, against 44% for director fame"],
         ["6 / 6", "test years in which the model beat director fame"],
@@ -75,13 +75,13 @@ window.SITE = {
     {
       id: "chaos",
       title: "Choose Your Chaos",
-      sub: "A sarcastic, comic-panel game about everyday safety",
+      sub: "A choose-your-path comic game about women's safety in India: funny, not fearful",
       when: "Nov 2026",
       where: "Human–Computer Interaction · Plaksha University",
       team: "Team project, repository led by Neeti Kurulkar",
       repo: "https://github.com/neeti-kurulkar/choose-your-chaos",
       live: "https://neeti-kurulkar.github.io/choose-your-chaos/",
-      desc: "Safety advice for women in India is usually either preachy or frightening. We made it funny instead: a choose-your-path comic where the jokes land on situations and myths, never on the player, and the endings unlock moves to use in real life.",
+      desc: "Most safety advice for women in India either lectures or scares. Choose Your Chaos takes another route: a sarcastic, comic-panel game set in everyday situations (the cab, the dinner, the commute, the wedding) where your choices shape what happens next. The jokes land on situations and myths, never on the player. Each ending unlocks practical moves to use in real life, with a calm page of verified helplines, and nothing a player does leaves their device.",
       results: [
         ["4", "scenarios playable end to end"],
         ["0", "network requests beyond loading the app"],
@@ -93,11 +93,11 @@ window.SITE = {
     {
       id: "insurance",
       title: "Insurance, explained by an agent",
-      sub: "AI and pricing systems at Ensuredit",
+      sub: "ML and generative AI that help customers understand and buy insurance",
       when: "Mar 2025 – Dec 2025",
       where: "Ensuredit Technologies",
       team: "Industry work. Code and client data stay private.",
-      desc: "Nine months on the systems behind insurance: an advisory agent that answers customer questions with live quotes, the APIs and pricing engine underneath it, and models that inspect car damage from photos and forecast sales.",
+      desc: "Nine months at Ensuredit building ML and generative-AI products for insurance: an advisory agent that answers customers' questions and quotes live prices, a model that assesses car damage from photos, sales forecasts used by more than ten enterprise clients, and the pricing APIs that let a new client go live in under three weeks.",
       results: [
         ["87%", "accuracy for damage assessment from photos"],
         ["< 3 weeks", "to roll out to a new client"],
