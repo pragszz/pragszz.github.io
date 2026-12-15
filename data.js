@@ -1,0 +1,130 @@
+/* All words and numbers on the site live here. Edit this file to update the portfolio.
+   Every metric comes from Pragya's résumé or the project repositories.
+   Project pages show only a description, results and the tools used:
+   no architecture or method details. */
+window.SITE = {
+  name: "Pragya Singhal",
+  first: "Pragya",
+  email: "pragyasinghal17@gmail.com",
+  github: "https://github.com/pragszz",
+  linkedin: "https://www.linkedin.com/in/singhal-pragya/",
+
+  /* To show a photo, put it next to index.html and set e.g. photo: "me.jpg". */
+  photo: "me.jpg",
+
+  headline: "Somewhere between overthinking and engineering.",
+  intro: "MS in AI at Plaksha University (2027) · BSc Mathematics, UBC · previously ML and GenAI at Ensuredit.",
+
+  /* The moving ribbon on the home page. */
+  ribbon: ["Machine learning", "AI agents", "LLM security", "Computer vision", "Climate AI", "Evaluation"],
+
+  projects: [
+    {
+      id: "trustlens",
+      title: "Caught in 4K",
+      sub: "TrustLens, a trust layer for AI that reads untrusted content",
+      when: "Nov 2026 – now",
+      where: "AI in Practice · Plaksha University",
+      team: "Two-person team",
+      repo: "https://github.com/pragszz/TrustLens/tree/multi-agent-stage",
+      desc: "AI shopping assistants read seller listings and believe them. Some listings lie, and some hide instructions meant for the AI. TrustLens checks every listing before the assistant is allowed to use it, so a seller can no longer steer what the assistant tells a shopper.",
+      results: [
+        ["33% → 0%", "assistant runs hijacked, without and with TrustLens"],
+        ["84–89%", "of attacks caught"],
+        ["0.98", "AUROC, at best"],
+        ["1.2%", "of honest listings wrongly blocked, when 1% of the catalogue is poisoned"]
+      ],
+      tech: ["Python", "LangGraph", "Qwen3-VL", "Prompt Guard 2", "Marqo", "RapidOCR", "vLLM", "MCP", "FastAPI", "React", "DVC", "MLflow"]
+    },
+    {
+      id: "physiheat",
+      title: "PhysiHeat",
+      sub: "Deep learning for street-level heat stress in Delhi",
+      when: "Nov 2026 – now",
+      where: "Deep Learning · Plaksha University",
+      team: "Team of three: Soham, Neeti and Pragya",
+      repo: "https://github.com/pragszz/physiheat",
+      status: "In progress",
+      desc: "Planners in Delhi want to know what a row of trees does to the heat a pedestrian feels at 2 pm. The physics model that answers it is slow. We're training a network to answer in milliseconds, so a planner can try a change and see the result straight away.",
+      results: [
+        ["~12 ms", "per 1 m map tile, instead of a full physics run"],
+        ["4.11 °C", "error (MAE) of the reproduced NeurIPS 2023 baseline"],
+        ["0.81", "R² of that baseline"],
+        ["45", "urban areas of Delhi in the dataset"]
+      ],
+      tech: ["Python", "PyTorch", "LightGBM", "SOLWEIG", "ERA5", "Google Earth Engine"]
+    },
+    {
+      id: "sundance",
+      title: "83 films. Ten bids.",
+      sub: "Which Sundance films should a streaming service bid on?",
+      when: "Nov 2026",
+      where: "ML for Business Analytics · Plaksha University",
+      team: "Team of three: Pragya, Archit and Neeti",
+      repo: "https://github.com/pragszz/sundance-acquisitions",
+      desc: "Every January, a streaming service sees a few dozen festival films and can seriously bid on maybe ten. The usual shortcut is to back the famous director. We tested whether a model picks better, on Sundance films from 2014 to 2022.",
+      results: [
+        ["70%", "of the popularity gap closed, against 44% for director fame"],
+        ["6 / 6", "test years in which the model beat director fame"],
+        ["43%", "of picks in the year's top ten, against 25% for director fame"],
+        ["47%", "of the quality gap closed, where director fame scores −27%"]
+      ],
+      note: "Gap closed: 0% is a random list of ten films, 100% is the best possible list in hindsight.",
+      tech: ["Python", "scikit-learn", "pandas", "IMDb data", "Wikidata", "Plotly"]
+    },
+    {
+      id: "chaos",
+      title: "Choose Your Chaos",
+      sub: "A sarcastic, comic-panel game about everyday safety",
+      when: "Nov 2026",
+      where: "Human–Computer Interaction · Plaksha University",
+      team: "Team project, repository led by Neeti Kurulkar",
+      repo: "https://github.com/neeti-kurulkar/choose-your-chaos",
+      live: "https://neeti-kurulkar.github.io/choose-your-chaos/",
+      desc: "Safety advice for women in India is usually either preachy or frightening. We made it funny instead: a choose-your-path comic where the jokes land on situations and myths, never on the player, and the endings unlock moves to use in real life.",
+      results: [
+        ["4", "scenarios playable end to end"],
+        ["0", "network requests beyond loading the app"],
+        ["360 px", "phone width it is tested at"],
+        ["7", "tasks in the user-test plan"]
+      ],
+      tech: ["JavaScript", "Vite", "GSAP", "SVG", "Playwright", "axe", "Lighthouse"]
+    },
+    {
+      id: "insurance",
+      title: "Insurance, explained by an agent",
+      sub: "AI and pricing systems at Ensuredit",
+      when: "Mar 2025 – Dec 2025",
+      where: "Ensuredit Technologies",
+      team: "Industry work. Code and client data stay private.",
+      desc: "Nine months on the systems behind insurance: an advisory agent that answers customer questions with live quotes, the APIs and pricing engine underneath it, and models that inspect car damage from photos and forecast sales.",
+      results: [
+        ["87%", "accuracy for damage assessment from photos"],
+        ["< 3 weeks", "to roll out to a new client"],
+        ["10+", "enterprise clients using the forecasts and dashboards"],
+        ["Live", "advisory agent with real-time quotes"]
+      ],
+      tech: ["Python", "Go", "LangGraph", "OpenAI API", "PyTorch", "GCP", "AWS S3", "ClickHouse"]
+    }
+  ],
+
+  /* Newest first. */
+  journey: [
+    { y: "2026 – 27", t: "MS in Artificial Intelligence", o: "Plaksha University, Mohali" },
+    { y: "Sep – Dec 2025", t: "ML & GenAI Engineering", o: "Ensuredit Technologies" },
+    { y: "Mar – Aug 2025", t: "Machine Learning Intern", o: "Ensuredit Technologies" },
+    { y: "2024", t: "BSc Mathematics", o: "The University of British Columbia" },
+    { y: "2022 – 24", t: "Outreach Director", o: "Women in Data Science @ UBC" },
+    { y: "2023", t: "Team lead, Data Science for Social Good × WiDS", o: "Soul Bite Food" },
+    { y: "2023 – 24", t: "Student Fundraiser", o: "UBC Development and Alumni Engagement" },
+    { y: "2022", t: "Data Analyst Intern", o: "Infarsight" }
+  ],
+
+  /* From the résumé. */
+  skills: [
+    ["Languages & data", "Python, Go, R, JavaScript, SQL, Pandas, NumPy, Spark"],
+    ["Machine learning", "PyTorch, scikit-learn, LightGBM, XGBoost"],
+    ["LLMs & agents", "LangGraph, CrewAI, MCP, OpenAI API, vLLM, Qdrant"],
+    ["MLOps & web", "FastAPI, React, Docker, MLflow, DVC, GitHub Actions, AWS, GCP"]
+  ]
+};
