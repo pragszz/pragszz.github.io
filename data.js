@@ -39,18 +39,18 @@ window.SITE = {
     {
       id: "physiheat",
       title: "PhysiHeat",
-      sub: "Street-level heat maps for Delhi in milliseconds, so planners can test where shade helps most",
+      sub: "Deep-learning emulation of street-level heat stress: a strong baseline first, then new architectures to beat it",
       when: "Nov 2026 – now",
       where: "Deep Learning · Plaksha University",
       team: "Team of three: Soham, Neeti and Pragya",
       repo: "https://github.com/pragszz/physiheat",
       status: "In progress",
-      desc: "The heat a pedestrian feels on a Delhi street in May depends on shade, walls and open sky, not just the air temperature. Physics simulations can map it street by street, but each run is far too slow for a planner trying out ideas. PhysiHeat is a deep-learning model that produces the same street-level heat maps in milliseconds, so a question like \u201cwhat if we planted trees here?\u201d gets an answer straight away. Built on open satellite and weather data.",
+      desc: "Street-level heat stress depends on shade, walls and open sky, and the physics simulations that map it are slow. PhysiHeat trains deep-learning models to produce the same heat maps in milliseconds. We started by building a baseline, reproducing a published NeurIPS 2023 model, and are now exploring new architectures to beat it, each tested on neighbourhoods and heatwave days the model has never seen. Applying the model to planning questions in Delhi is the next step and still in the works.",
       results: [
         ["~12 ms", "per 1 m map tile, instead of a full physics run"],
         ["4.11 °C", "error (MAE) of the reproduced NeurIPS 2023 baseline"],
         ["0.81", "R² of that baseline"],
-        ["45", "urban areas of Delhi in the dataset"]
+        ["45", "urban areas in the dataset"]
       ],
       tech: ["Python", "PyTorch", "LightGBM", "SOLWEIG", "ERA5", "Google Earth Engine"]
     },
@@ -75,13 +75,13 @@ window.SITE = {
     {
       id: "chaos",
       title: "Choose Your Chaos",
-      sub: "A choose-your-path comic game about women's safety in India: funny, not fearful",
+      sub: "An interactive comic game that builds awareness of women's safety in India",
       when: "Nov 2026",
       where: "Human–Computer Interaction · Plaksha University",
       team: "Team project, repository led by Neeti Kurulkar",
       repo: "https://github.com/neeti-kurulkar/choose-your-chaos",
       live: "https://neeti-kurulkar.github.io/choose-your-chaos/",
-      desc: "Most safety advice for women in India either lectures or scares. Choose Your Chaos takes another route: a sarcastic, comic-panel game set in everyday situations (the cab, the dinner, the commute, the wedding) where your choices shape what happens next. The jokes land on situations and myths, never on the player. Each ending unlocks practical moves to use in real life, with a calm page of verified helplines, and nothing a player does leaves their device.",
+      desc: "Choose Your Chaos is an interactive comic game about women's safety in India. Players step through everyday situations (the cab, the dinner, the commute, the wedding) and make choices that shape what happens next. The aim is awareness: recognising risky moments, questioning common myths, and knowing practical steps and verified helplines to turn to. It is designed to open up conversations and build community, with a planned space for people to share their own experiences once ethics approval is in place. Privacy comes first: nothing a player does leaves their device.",
       results: [
         ["4", "scenarios playable end to end"],
         ["0", "network requests beyond loading the app"],
@@ -93,11 +93,11 @@ window.SITE = {
     {
       id: "insurance",
       title: "Insurance, explained by an agent",
-      sub: "ML and generative AI that help customers understand and buy insurance",
+      sub: "An advisory agent, damage assessment and pricing systems for insurance customers",
       when: "Mar 2025 – Dec 2025",
       where: "Ensuredit Technologies",
       team: "Industry work. Code and client data stay private.",
-      desc: "Nine months at Ensuredit building ML and generative-AI products for insurance: an advisory agent that answers customers' questions and quotes live prices, a model that assesses car damage from photos, sales forecasts used by more than ten enterprise clients, and the pricing APIs that let a new client go live in under three weeks.",
+      desc: "Nine months at Ensuredit building products for insurance: an advisory agent that answers customers' questions and quotes live prices, a model that assesses car damage from photos, sales forecasts used by more than ten enterprise clients, and the pricing APIs that let a new client go live in under three weeks.",
       results: [
         ["87%", "accuracy for damage assessment from photos"],
         ["< 3 weeks", "to roll out to a new client"],
