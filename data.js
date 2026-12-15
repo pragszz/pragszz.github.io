@@ -22,12 +22,12 @@ window.SITE = {
     {
       id: "caughtin4k",
       title: "Caught in 4K",
-      sub: "A security layer that stops AI shopping assistants being manipulated by fake or booby-trapped listings",
+      sub: "A trust layer between untrusted content and AI, so assistants act only on verified facts",
       when: "Nov 2026 – now",
       where: "AI in Practice · Plaksha University",
       team: "Two-person team",
       repo: "https://github.com/pragszz/TrustLens/tree/multi-agent-stage",
-      desc: "AI shopping assistants believe whatever sellers write. That becomes a problem when a listing's photo doesn't match its description, or when it hides instructions aimed at the AI itself. Caught in 4K screens every listing before an assistant is allowed to use it, so shoppers get answers based on what is actually for sale, not on what a seller wants the AI to say. Tested on 1,632 real Myntra listings with planted attacks.",
+      desc: "Caught in 4K is a trust layer that sits between untrusted content and an AI. It checks each item against its own photos, text and details, blocks instructions hidden for the AI, and passes only verified facts to the assistant, while an AI attacker keeps testing the defence. Built first for marketplace listings, it works across domains, from shopping to documents such as PDFs and résumés. The name is slang for being caught red-handed, with clear evidence.",
       results: [
         ["33% → 0%", "assistant runs hijacked, without and with Caught in 4K"],
         ["84–89%", "of attacks caught"],
