@@ -54,7 +54,7 @@ h1,h2,h3,p{margin:0}
 .hello{font-size:clamp(26px,2.6vw,36px);font-weight:600;line-height:1.2}
 .hello b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:600}
 .hero h1{font-size:clamp(30px,3.4vw,46px);font-weight:600;line-height:1.18;letter-spacing:-.01em;margin:6px 0 12px;max-width:25ch}
-.intro{color:var(--mute);font-size:14.5px;max-width:52ch;margin-bottom:22px}
+.intro{color:var(--mute);font-size:14.5px;max-width:52ch}
 .photo{justify-self:end}
 .win img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:50%;display:block}
 .mono-card{display:grid;place-items:center}

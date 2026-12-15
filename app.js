@@ -43,10 +43,6 @@ function home(){
       <p class="hello">Hello, I'm <b>${esc(S.first)}.</b></p>
       <h1>${esc(S.headline)}</h1>
       <p class="intro">${esc(S.intro)}</p>
-      <div class="cta">
-        <a class="btn light" href="#contact" data-tab="contact">Get in touch</a>
-        <a class="btn" href="#projects" data-tab="projects">View all works</a>
-      </div>
     </div>
     ${photo()}
   </section>
@@ -156,14 +152,6 @@ function route(){
   }
 }
 
-/* Buttons in the hero switch tabs without a full re-render. */
-app.addEventListener('click', e => {
-  const a = e.target.closest('[data-tab]');
-  if (!a) return;
-  e.preventDefault();
-  history.pushState(null, '', '#' + a.dataset.tab);
-  route();
-});
 addEventListener('hashchange', route);
 route();
 }
